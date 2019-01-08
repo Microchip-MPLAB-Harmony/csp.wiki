@@ -24,4 +24,7 @@ The MPLAB® Harmony Configurator can be installed in two ways: via the Microchip
 ## Installing MPLAB® Harmony Configurator from the Microchip Plugins Update Center
 By default, MHC is not installed with MPLAB® X IDE, hence users need to download and install it separately. Follow these steps to download MHC through Microchip Plugins Update Center:
 
+1. In the MPLAB® X IDE, go to Tools → Plugins.
+2. In the Plugins window, click Available Plugins.
+
 
