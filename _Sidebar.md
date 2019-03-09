@@ -1,0 +1,7 @@
+[Device Family Support](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/device_support)
+
+[Harmony Configurator v3 User Guide](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)
+
+[Create Your First Peripheral Library Project with Harmony 3](https://github.com/Microchip-MPLAB-Harmony/csp/wiki/Create-your-first-peripheral-library-project)
+
+[Getting started with Harmony 3 on the SAMA5D2](https://github.com/Microchip-MPLAB-Harmony/csp/wiki/Getting-started-with-Harmony-3-on-the-SAMA5D2)
