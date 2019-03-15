@@ -15,4 +15,5 @@ microprocessor devices and development of simple applications that directly
 control peripheral hardware with minimal external dependencies.  Refer to
 the following links for repository and interface information.
  - [MPLAB Harmony 3 CSP](https://github.com/Microchip-MPLAB-Harmony/csp)
+ - [Create Your first Peripheral Library Project](https://github.com/Microchip-MPLAB-Harmony/csp/wiki/Create-your-first-peripheral-library-project)
  - [MPLAB Harmony 3 CSP API Help](https://microchip-mplab-harmony.github.io/csp)
