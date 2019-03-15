@@ -13,7 +13,8 @@ This repository contains the MPLAB® Harmony 3 Chip Support Package (CSP).  The
 CSP supports initialization of Microchip 32-bit SAM and PIC microcontroller and
 microprocessor devices and development of simple applications that directly
 control peripheral hardware with minimal external dependencies.  Refer to
-the following links for repository and interface information.
+the following links for repository, tutorial, and interface information.
  - [MPLAB Harmony 3 CSP](https://github.com/Microchip-MPLAB-Harmony/csp)
- - [Create Your first Peripheral Library Project](https://github.com/Microchip-MPLAB-Harmony/csp/wiki/Create-your-first-peripheral-library-project)
+ - [Create Your First Peripheral Library Project](https://github.com/Microchip-MPLAB-Harmony/csp/wiki/Create-your-first-peripheral-library-project)
+ - [Getting Started With the SAMA5D2](https://github.com/Microchip-MPLAB-Harmony/csp/wiki/Getting-started-with-Harmony-3-on-the-SAMA5D2)
  - [MPLAB Harmony 3 CSP API Help](https://microchip-mplab-harmony.github.io/csp)
