@@ -25,7 +25,7 @@ NOTE: From here on when the document references launching MHC it refers to the
 mhc.jar file downloaded by the downloader along with the rest of the Harmony
 Framework.
 
-####Launching an Existing Project
+### Launching an Existing Project
 
 Demo applications can be found in the apps directory in each Harmony repository
 downloaded.  To load the demo application in MHC run:
