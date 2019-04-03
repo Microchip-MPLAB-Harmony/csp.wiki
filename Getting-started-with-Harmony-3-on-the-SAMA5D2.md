@@ -46,7 +46,7 @@ directory)/sam\_a5d2\_xult.IAR/(project name).eww.  Once IAR is
 launched simply build the application and load the harmony.bin image as
 described below.
 
-####Creating a New Project
+### Creating a New Project
 
 Once you've cloned the Harmony 3 framework launch MHC by running:
 >`java -jar mhc.jar -fw="(path to where you downloaded harmony)" -mode=gui`.
@@ -109,7 +109,7 @@ Now build your application.  Once the application is built copy the harmony.bin
 file that was generated to the SD card.  Insert the SD card into the board, apply
 power, and your Harmony application should boot and run.
 
-###### Debugging your application:
+#### Debugging your application:
 IAR supports source-level debugging of your application.  First connect the
 SAM-ICE JTAG debugger to the JTAG header on the development board.  Go to
 >`Options->Debugger`
