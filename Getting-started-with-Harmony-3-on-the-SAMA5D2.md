@@ -31,6 +31,8 @@ Demo applications can be found in the apps directory in each Harmony repository
 downloaded.  To load the demo application in MHC run:
 >`java -jar mhc.jar -fw"(path to where you downloaded harmony)" -mode=gui -c="(path to harmony.prj file associated with the demo application you'd like to run.  e.g.  ../csp/apps/uart/uart_echo_interrupt/firmware/src/config/sam_a5d2_xult/harmony.prj)"`
 
+**NOTE: MHC must be launched from inside the mhc directory.  You can't be in another directory and give a path to mhc.jar, you must be inside the same directory as the mhc.jar file or MHC won't run correctly.**
+
 This will launch the existing project in MHC.  For documentation on the demo
 applications shipped with Harmony refer to the github.io pages for the
 repository containing the app you'd like to run.  (e.g.
