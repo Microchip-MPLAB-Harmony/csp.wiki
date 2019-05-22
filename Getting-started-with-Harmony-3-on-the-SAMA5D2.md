@@ -33,6 +33,8 @@ downloaded.  To load the demo application in MHC run:
 
 **NOTE: MHC must be launched from inside the mhc directory.  You can't be in another directory and give a path to mhc.jar, you must be inside the same directory as the mhc.jar file or MHC won't run correctly.**
 
+**Make sure the firmware path (-fw=) contains a trailing directory separator (/ on Linux, \ on Windows)**
+
 This will launch the existing project in MHC.  For documentation on the demo
 applications shipped with Harmony refer to the github.io pages for the
 repository containing the app you'd like to run.  (e.g.
