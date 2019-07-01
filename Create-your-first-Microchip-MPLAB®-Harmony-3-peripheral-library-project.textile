@@ -1,7 +1,6 @@
 h1. Overview
 
-The purpose of this tutorial is to show you how to use MPLAB® Harmony 3 to create a simple "heartbeat" LED application that flashes an LED using the MPLAB® X IDE and the MPLAB® Harmony Configurator (MHC).  As a bonus, you can reuse the heartbeat LED application in future projects as a simple indicator of system health.
-This tutorial focuses on direct use of MPLAB® Harmony peripheral libraries to build an application.  If you are interested in using interoperable MPLAB® Harmony drivers, services, or middleware in your application, please see "Creating Your First Project - Harmony" when you've finished with this tutorial.
+The purpose of this tutorial is to show you how to use Microchip MPLAB® Harmony 3 to create a simple "heartbeat" LED application that flashes an LED using the MPLAB® X IDE and the MPLAB® Harmony Configurator (MHC). As a bonus, you can reuse the heartbeat LED application in future projects as a simple indicator of system health. This tutorial focuses on direct use of MPLAB® Harmony peripheral libraries to build an application. If you are interested in using interoperable MPLAB® Harmony drivers, services, or middleware in your application, please see "Creating Your First Project - Harmony" when you've finished with this tutorial.
 The application can be defined by the following flowchart:
 
 |-. !images/getting_started/flowchart.png!|
@@ -36,7 +35,7 @@ h1. Create a new project
 # Click **Next**.
   !images/getting_started/new_project_step1.png!
   **Note:** If 32-Bit MPLAB® Harmony 3 Project is not displayed, please download and install the MPLAB® Harmony 3 Configurator before continuing with these steps.
-# Enter the path to the folder in which you downloaded the MPLAB Harmony 3 packages in the Framework Path edit box.
+# Enter the path to the folder in which you downloaded the MPLAB® Harmony 3 packages in the Framework Path edit box.
   !images/getting_started/new_project_step2.png!
 # In the Project Setting dialog window, fill in or select the information needed as follows:
 ** Location: Create a **"MyBlinky"** folder in the location of your choice.
@@ -77,7 +76,7 @@ h1. Setup MPLAB® Harmony Project Configurator to Generate Code
     **USER_RECENT:** The user will be prompted with a merge window for all generated files that contain user modifications.
     **OVERWRITE:** All generated file content will be replaced by the contents of this generate operation. All user changes will be overwritten.
 # Let's examine the software just created in the Projects panel of MPLAB® X IDE **Header Files** are shown on the top and **Source Files** are shown on the bottom.
-  **Note:** the icons used in this picture of the project's organization make it seem like the files of the project are organized this way on disk. In fact, this is a virtual organization of these files, not an actual one.  On disk, the source and header files are not separated.
+  **Note:** the icons used in this picture of the project's organization make it seem like the files of the project are organized this way on disk. In fact, this is a virtual organization of these files, not an actual one. On disk, the source and header files are not separated.
 The following table describes the Header and **Source files** generated from the sample project:
 
 |_. # |_. Source File |_. Descriptions |
