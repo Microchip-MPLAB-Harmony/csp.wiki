@@ -5,12 +5,12 @@ The SAMA5D2's ROM boot loader looks for a second stage boot loader in external N
 As of the 3.2 release of Harmony only loading the AT91bootstrap and Harmony application from an external SD card has been tested. To boot your Harmony application for the SD card, first format the card with the FAT file system.
 Next, download the AT91Bootstrap binary from [here](https://github.com/Microchip-MPLAB-Harmony/at91bootstrap/blob/master/boot.bin) and place the boot.bin on the SD card.
 
-The next step is to download the Harmony 3 framework. This process can be automated using the MPLAB® Harmony Framework Management Tool. First clone the MHC repository found [here](https://github.com/Microchip-MPLAB-Harmony/mhc) and launch the harmony-downloader.jar
->`java -jar harmony-downloader.jar`.
+The next step is to download the Harmony 3 framework. This process can be automated using the MPLAB® Harmony Framework Management Tool. First clone the MHC repository found [here](https://github.com/Microchip-MPLAB-Harmony/contentmanager) and launch the harmony-content-manager.jar
+>`java -jar harmony-content-manager.jar`.
 
 The downloader will clone the Harmony 3 repositories that you select.
 
-NOTE: From here on when the document references launching MHC it refers to the mhc.jar file downloaded by the downloader along with the rest of the Harmony Framework.
+NOTE: From here on when the document references launching MHC it refers to the mhc.jar file downloaded by the content manager with the mhc repository, along with the rest of the Harmony Framework.
 
 ### Launching an Existing Project
 
