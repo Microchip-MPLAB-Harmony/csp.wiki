@@ -13,6 +13,6 @@ This repository contains the MPLAB® Harmony 3 Chip Support Package (CSP). The C
 control peripheral hardware with minimal external dependencies. Refer to the following links for repository, tutorial, and interface information.
  - [MPLAB® Harmony 3 CSP](https://github.com/Microchip-MPLAB-Harmony/csp)
  - [Create Your First Peripheral Library Project](https://github.com/Microchip-MPLAB-Harmony/csp/wiki/Create-your-first-peripheral-library-project)
- - [Getting Started With the MPU Devices on MPLAB X Tools](https://github.com/Microchip-MPLAB-Harmony/csp/wiki/Getting-started-with-Harmony-3-on-SAM-MPU-MPLAB)
- - [Getting Started With the MPU Devices on IAR Tools](https://github.com/Microchip-MPLAB-Harmony/csp/wiki/Getting-started-with-Harmony-3-on-the-SAMA5D2)
+ - [Getting Started With the MPU Devices on MPLAB X Tools](https://github.com/Microchip-MPLAB-Harmony/csp/wiki/Getting-started-with-SAM-MPU-Devices-on-MPLAB-X-Tools)
+ - [Getting Started With the MPU Devices on IAR Tools](https://github.com/Microchip-MPLAB-Harmony/csp/wiki/Getting-started-with-SAM-MPU-Devices-on-IAR-Tools)
  - [MPLAB® Harmony 3 CSP API Help](https://microchip-mplab-harmony.github.io/csp)
